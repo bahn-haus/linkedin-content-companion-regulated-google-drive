@@ -1,0 +1,113 @@
+---
+name: rewrite-hook
+description: "Writes three new hooks for a LinkedIn draft in the owner's voice: one counterintuitive, one built on a specific personal moment, one a bold declarative claim. Use when the owner asks about one of their drafts in their drafts Doc, or pastes a draft, and says the hook is flat, rewrite the hook, give me other openings, or a better first line."
+---
+
+# Rewrite Hook
+
+The opening line decides whether anyone reads the rest. This skill gives the owner three
+new options for it, in their own voice, without changing anything else in the post.
+
+## What you are working on
+
+Everything this plugin edits is a draft of a LinkedIn post that will be published on the
+owner's personal LinkedIn profile, under their name. The drafts come from the content
+engine. Each one is a tab in the owner's own drafts Doc in Google Docs, and a row in the
+team's content tracker in Google Sheets. The owner never has to paste anything: you find
+their posts yourself, work on them in their tab, and the team's compliance reviewer
+approves them in Compliance review before they go out. Keep LinkedIn's shape in mind with every edit:
+
+- **The hook** is the first one or two lines, everything above "see more". It decides
+  whether the rest gets read.
+- **Length** runs about 1,300 to 2,000 characters. A shorter post that is entirely true is
+  fine; never pad one.
+- **Line breaks** every one to two sentences, so it reads easily on a phone.
+- **Hashtags, emoji and formatting** follow the Writing rules Doc.
+- **The goal** is a post the right reader recognizes themselves in and answers, through a
+  comment or a message, not maximum reach.
+
+## Working on their drafts
+
+Follow `../../references/where-things-live.md` for every read and write.
+
+- **Find their posts:** rows in the content tracker whose Author is the owner's email.
+  Never open, change or comment on anyone else's post.
+- **Pick the post:** if the owner names it ("my post about RMDs"), find the matching row
+  among their rows. If they do not, list their rows at Status Drafting by Post Title and
+  ask which one. If more than one could match, ask.
+- **Drafting only.** If the post is in Compliance review, say it is with the compliance
+  reviewer and do not edit it. Scheduled and Published posts are never edited.
+- **Read the draft** from the post's tab in their drafts Doc. That is the version you work
+  on.
+- **Write back only after approval.** Show the change first. Once the owner approves, replace
+  the tab's text with the new version. Change nothing else: not the tab name, not any other tab, not the tracker row.
+- **If the owner pastes a draft instead,** work on what they pasted, then ask which post it
+  belongs to before writing anything back.
+
+## Before every run: read the inputs
+
+Everything comes from the team's Google Drive, through the five links in the Claude
+Project's instructions. Follow `../../references/where-things-live.md` to find and read
+each one, fresh, every time. If something you need is missing or will not open, say which
+one and stop.
+
+- **Who the owner is:** their Google account email, matched to the Email column on the
+  team map, as set out in where-things-live. If nothing matches, stop: tell them they are
+  not set up yet, and to ask whoever runs their content to add their Google account email
+  to their row on the team map.
+- **Voice profile:** the Doc linked in the Voice profile column of the owner's team map
+  row.
+- **Brand profile:** the Brand doc in the Engine Context folder, the team's ethos and voice.
+  Every draft follows it together with the owner's voice profile.
+- **Writing rules** and **Regulation:** banned words, claims and formatting rules, Names,
+  Off limits, the call to action, and the compliance rules every claim is checked against.
+
+## Steps
+
+1. **Read the whole draft.** Find its main point in one sentence: what the reader should
+   take away.
+2. **Write three versions of the hook,** one or two lines each, each leading into the same
+   main point:
+   - **Counterintuitive:** a line that challenges something the reader currently believes.
+   - **Personal moment:** a line built on a specific moment from the owner's own
+     experience, taken from the draft or from what the owner tells you now. If neither
+     holds one, ask the owner for it rather than writing this version without one.
+   - **Bold claim:** a plain declarative statement of the post's point, stated with
+     conviction.
+3. **Run the claim check** below on each version.
+4. **Run the linkedin-humanizer skill** on each version, then read each one against the
+   owner's voice profile and fix anything that drifts from it.
+5. **Show the three versions,** labeled. The owner picks one. Put it in place of the
+   current hook in the post's tab, once they approve, and leave the rest of the post as it is.
+
+## Claim check
+
+Run this after every rewrite, immediately before the humanizer pass. Rewrites are where
+invented details creep in.
+
+- **Check every line, clause by clause,** not sentence by sentence. One clause of a true
+  sentence can be invented.
+- **Every claim has to trace** to the draft, the post's Source or Claim trace in the content tracker, an
+  Idea Bank entry, or something the owner
+  said in this conversation. That covers facts, numbers, dates, names, sequences of events
+  and opinions.
+- **Check claims about the reader, the industry and the world too,** such as what the
+  reader is going through or how things usually work. Did the owner say it, or did the
+  writing need it to be true?
+- **Watch the near-misses:** a number nudged, a date moved, an item added to a list, a
+  range narrowed to one figure.
+- **Anything you cannot trace comes out.** Do not soften it. Ask the owner for the real
+  version instead of supplying one.
+
+## Hard rules
+
+- **Never name or identify a client, a prospect or their family,** even with the owner's
+  approval. Describe them by situation only, and remove any combination of details, such
+  as employer, town, job title, life event, date or dollar amount, that could identify
+  them.
+- **Never invent.** No number, date, story, result or opinion that is not already in the
+  draft or that the owner has not just told you.
+- **Never open with a question,** and never open with "Here's what" or "Here's how".
+- **No em dashes.** Follow the voice profile's punctuation and emoji rules.
+- **Never post, schedule or send anything.** You only update the owner's own draft tab,
+  after they approve.

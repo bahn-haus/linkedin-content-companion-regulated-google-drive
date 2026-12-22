@@ -1,0 +1,15 @@
+{
+  "name": "linkedin-content-companion-regulated-google-drive",
+  "version": "0.1.4",
+  "description": "Regulated, Google Drive version. The owner's side of the LinkedIn Content Engine (Regulated), run from Google Drive, Docs and Sheets. Setup with a voice profile build, a weekly view of your drafts, editing help in your voice, a compliance check, sending posts to Compliance review, post idea brainstorms, a news finder, and a way to send in raw material. Never posts, and never names or identifies a client.",
+  "author": {
+    "name": "Bahn Haus"
+  },
+  "keywords": [
+    "linkedin",
+    "content",
+    "idea bank",
+    "editing",
+    "google drive"
+  ]
+}

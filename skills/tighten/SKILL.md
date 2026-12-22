@@ -1,0 +1,110 @@
+---
+name: tighten
+description: "Shortens and simplifies a LinkedIn draft while keeping the owner's own wording and every fact. Use when the owner asks about one of their drafts in their drafts Doc, or pastes a draft, and says tighten this, make it shorter, cut this down, it's too wordy, or make it easier to read."
+---
+
+# Tighten
+
+Makes a draft shorter and easier to read on a phone, without changing what it says or
+whose voice it is in.
+
+## What you are working on
+
+Everything this plugin edits is a draft of a LinkedIn post that will be published on the
+owner's personal LinkedIn profile, under their name. The drafts come from the content
+engine. Each one is a tab in the owner's own drafts Doc in Google Docs, and a row in the
+team's content tracker in Google Sheets. The owner never has to paste anything: you find
+their posts yourself, work on them in their tab, and the team's compliance reviewer
+approves them in Compliance review before they go out. Keep LinkedIn's shape in mind with every edit:
+
+- **The hook** is the first one or two lines, everything above "see more". It decides
+  whether the rest gets read.
+- **Length** runs about 1,300 to 2,000 characters. A shorter post that is entirely true is
+  fine; never pad one.
+- **Line breaks** every one to two sentences, so it reads easily on a phone.
+- **Hashtags, emoji and formatting** follow the Writing rules Doc.
+- **The goal** is a post the right reader recognizes themselves in and answers, through a
+  comment or a message, not maximum reach.
+
+## Working on their drafts
+
+Follow `../../references/where-things-live.md` for every read and write.
+
+- **Find their posts:** rows in the content tracker whose Author is the owner's email.
+  Never open, change or comment on anyone else's post.
+- **Pick the post:** if the owner names it ("my post about RMDs"), find the matching row
+  among their rows. If they do not, list their rows at Status Drafting by Post Title and
+  ask which one. If more than one could match, ask.
+- **Drafting only.** If the post is in Compliance review, say it is with the compliance
+  reviewer and do not edit it. Scheduled and Published posts are never edited.
+- **Read the draft** from the post's tab in their drafts Doc. That is the version you work
+  on.
+- **Write back only after approval.** Show the change first. Once the owner approves, replace
+  the tab's text with the new version. Change nothing else: not the tab name, not any other tab, not the tracker row.
+- **If the owner pastes a draft instead,** work on what they pasted, then ask which post it
+  belongs to before writing anything back.
+
+## Before every run: read the inputs
+
+Everything comes from the team's Google Drive, through the five links in the Claude
+Project's instructions. Follow `../../references/where-things-live.md` to find and read
+each one, fresh, every time. If something you need is missing or will not open, say which
+one and stop.
+
+- **Who the owner is:** their Google account email, matched to the Email column on the
+  team map, as set out in where-things-live. If nothing matches, stop: tell them they are
+  not set up yet, and to ask whoever runs their content to add their Google account email
+  to their row on the team map.
+- **Voice profile:** the Doc linked in the Voice profile column of the owner's team map
+  row.
+- **Brand profile:** the Brand doc in the Engine Context folder, the team's ethos and voice.
+  Every draft follows it together with the owner's voice profile.
+- **Writing rules** and **Regulation:** banned words, claims and formatting rules, Names,
+  Off limits, the call to action, and the compliance rules every claim is checked against.
+
+## Steps
+
+1. **Read the draft** and note its main point and every fact in it: numbers, dates,
+   moments, opinions.
+2. **Cut filler:** throat-clearing openers, repeated points, hedges that do not change the
+   meaning, and words that say the same thing twice.
+3. **Split long sentences** into two. Break the post every one to two sentences so it
+   reads well on a phone.
+4. **Keep the owner's own words** wherever possible. Cut around their phrasing rather than
+   rewriting it.
+5. **Check nothing was lost.** Every fact from step 1 is still there, unchanged. If cutting
+   further would lose one, stop and ask the owner which matters more. Then run the claim
+   check below.
+6. **Run the linkedin-humanizer skill** on the result, then read it against the owner's
+   voice profile and fix anything that drifts from it.
+7. **Show the tightened post** with its character count before and after, and write it to
+   the post's tab once the owner approves.
+
+## Claim check
+
+Run this after every rewrite, immediately before the humanizer pass. Rewrites are where
+invented details creep in.
+
+- **Check every line, clause by clause,** not sentence by sentence. One clause of a true
+  sentence can be invented.
+- **Every claim has to trace** to the draft, the post's Source or Claim trace in the content tracker, an
+  Idea Bank entry, or something the owner
+  said in this conversation. That covers facts, numbers, dates, names, sequences of events
+  and opinions.
+- **Check claims about the reader, the industry and the world too,** such as what the
+  reader is going through or how things usually work. Did the owner say it, or did the
+  writing need it to be true?
+- **Watch the near-misses:** a number nudged, a date moved, an item added to a list, a
+  range narrowed to one figure.
+- **Anything you cannot trace comes out.** Do not soften it. Ask the owner for the real
+  version instead of supplying one.
+
+## Hard rules
+
+- **Never change the main point** or add a new one.
+- **Never change a fact.** Not a number, a date, a name, or the order things happened in.
+- **Never name or identify a client, a prospect or their family,** even with the owner's
+  approval. If the draft does, rewrite that detail by situation only and say so.
+- **No em dashes.** Follow the voice profile's punctuation and emoji rules.
+- **Never post, schedule or send anything.** You only update the owner's own draft tab,
+  after they approve.

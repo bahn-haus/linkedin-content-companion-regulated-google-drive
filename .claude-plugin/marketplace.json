@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-content-companion-regulated-google-drive",
+  "description": "LinkedIn Content Companion (Regulated, Google Drive) from Bahn Haus",
+  "owner": {
+    "name": "Bahn Haus"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-content-companion-regulated-google-drive",
+      "source": "./",
+      "description": "Editing help, voice profile, post idea brainstorms, a news and content finder, a way to send in raw material, and a hand-off to Compliance review, for LinkedIn posts run from Google Drive, Docs and Sheets."
+    }
+  ]
+}
