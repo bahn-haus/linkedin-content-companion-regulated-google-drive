@@ -62,8 +62,8 @@ one and stop.
 - **Idea Bank:** every entry from the whole team, including Used Ideas and Done (read the
   Idea, Details and Page body columns). Used for the duplicate check. The owner's own entries (Author is them) are also used for
   breaking ties.
-- **Raw Materials Tracker:** every team member's rows from brainstorm-posts submitted in
-  the last 60 days (their Content starts with "Origin: brainstorm-posts"). Used for the
+- **Raw Materials Tracker:** every row from every team member submitted in the last 60
+  days, whichever skill sent it (read the Submission and Content columns). Used for the
   duplicate check. Finished ideas are sent here through the send-in-material skill.
 
 ## Step 1. Generate (silently)
@@ -97,8 +97,8 @@ Do this before saying anything beyond the opening line. Do not show the working.
      testimonial.
    - It never names or points to a client, a prospect or their family.
    - **Duplicate check, across the whole team:** compare it with every Idea Bank entry,
-     from anyone on the team, and with every brainstorm-posts row in the Raw Materials Tracker from the
-     last 60 days, from anyone on the team. If one already covers the same topic from the
+     from anyone on the team, and with every row in the Raw Materials Tracker from the last 60 days,
+     from anyone on the team, whatever sent it in. If one already covers the same topic from the
      same angle, replace the idea with a new one. A new angle on a familiar topic is fine.
      Never tell the owner that an idea overlapped, or whose it overlapped with.
 7. **Work out how many to pick from each pillar,** so the total is exactly 5:
