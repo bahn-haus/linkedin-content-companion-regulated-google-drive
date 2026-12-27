@@ -20,7 +20,7 @@ sent until an idea has been picked, built out and approved.
 - If they say something that could mean news or suggestions, such as "find me ideas", ask
   once: "Do you want content and news to react to, or would you like me to suggest some
   ideas?" For
-  news, use the find-inspiration skill. If it is not installed, say news isn't set up yet
+  news, use the find-news skill. If it is not installed, say news isn't set up yet
   and offer to suggest ideas instead.
 
 **Not this skill:** sending in something they already have (an article, notes, a photo):
@@ -34,7 +34,7 @@ or "help me with content", ask exactly this and wait for the answer:
 
 "Do you want content and news to react to, or would you like me to suggest some ideas?"
 
-If they want news or content to react to, hand over to the find-inspiration skill and stop
+If they want news or content to react to, hand over to the find-news skill and stop
 here. If it is not installed, say news isn't set up yet and offer to suggest ideas instead.
 Do not read or generate anything before they answer.
 

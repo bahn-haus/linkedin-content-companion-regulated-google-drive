@@ -31,8 +31,8 @@ engine picks it up. It is a drop-off and nothing more.
 
 **Not this skill:** when the owner wants help coming up with something to post about
 ("give me post ideas", "what should I post about", "I'm stuck"), use brainstorm-posts. If
-they want news or articles found for them ("find me inspiration", "what's in the news"),
-use find-inspiration. If they have material and also want ideas, send the material in first, then offer
+they want news or articles found for them ("find me news", "what's in the news"),
+use find-news. If they have material and also want ideas, send the material in first, then offer
 brainstorm-posts.
 
 ## Before every run: read the inputs

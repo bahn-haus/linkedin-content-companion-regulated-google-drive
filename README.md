@@ -46,9 +46,9 @@ compliance reviewer approves it before it goes out.
 - **brainstorm-posts.** Suggests post ideas from the content strategy, weighted by your
   pillar mix. You pick 5, answer a few quick questions about each, and each one is sent in
   as starting material for your posts. Say "give me post ideas."
-- **find-inspiration.** Finds recent news and content that fits your pillars, from
+- **find-news.** Finds recent news and content that fits your pillars, from
   trusted sources and the sites you read. You pick what to keep, give your take on each,
-  and each one is sent in as starting material for your posts. Say "find me inspiration."
+  and each one is sent in as starting material for your posts. Say "find me news."
 - **send-in-material.** Sends in something you already have, exactly as is: pasted
   text, a link, photos or files. Photos and files go to your own folder in Raw Materials
   Uploads. Nothing is edited or summarized. Say "send this in."

@@ -1,9 +1,9 @@
 ---
-name: find-inspiration
-description: "Finds recent news and content worth reacting to, from trusted sources and the sites the owner already reads, weighted by their pillar mix. Shows 5 at a time, gets the owner's take on each one they keep, and sends each to the Raw Materials Tracker as starting material for the content engine. Use when the owner says find me inspiration, what's in the news, find me something to read, find me articles, or anything worth posting about this week. If the request could mean either news or suggested ideas, such as find me ideas, this skill asks which they want before doing anything else. Not for suggesting post ideas (that is brainstorm-posts), and not for sending in something they already have (that is send-in-material)."
+name: find-news
+description: "Finds recent news and content worth reacting to, from trusted sources and the sites the owner already reads, weighted by their pillar mix. Shows 5 at a time, gets the owner's take on each one they keep, and sends each to the Raw Materials Tracker as starting material for the content engine. Use when the owner says find me news, find news, what's in the news, find me inspiration, find me something to read, find me articles, or anything worth posting about this week. If the request could mean either news or suggested ideas, such as find me ideas, this skill asks which they want before doing anything else. Not for suggesting post ideas (that is brainstorm-posts), and not for sending in something they already have (that is send-in-material)."
 ---
 
-# Find Inspiration
+# Find News
 
 The owner wants something to react to. This skill finds recent news and content that fits
 their pillars, shows them a short list, gets their take on what they keep, and sends each
@@ -11,7 +11,7 @@ one in as starting material for the content engine.
 
 ## When to use
 
-- "Find me inspiration", "what's in the news", "find me something to read"
+- "Find me news", "find me inspiration", "what's in the news", "find me something to read"
 - "Find me articles", "anything worth posting about this week?"
 - If they say something that could mean news or suggestions, such as "find me ideas", ask
   once: "Do you want content and news to react to, or would you like me to suggest some

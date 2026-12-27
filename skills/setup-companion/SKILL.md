@@ -52,7 +52,7 @@ access. Say which.
    - **No ideas and no drafts:** setup is done. Tell them their first drafts will be
      ready once the engine has ideas to work from, and to come back and say "show me my
      LinkedIn drafts" once a batch of drafts is ready. If they want to help it along in
-     the meantime, they can say "give me post ideas" or "find me inspiration," or send in
+     the meantime, they can say "give me post ideas" or "find me news," or send in
      something they already have by saying "send this in."
    - **Ideas, but no drafts yet:** setup is done. Tell them to come back and say "show
      me my LinkedIn drafts" once a batch of drafts is ready.
