@@ -35,9 +35,11 @@ Follow `../../references/where-things-live.md` for every read and write.
 - **Pick the post:** if the owner names it ("my post about RMDs"), find the matching row
   among their rows. If they do not, list their rows at Status Drafting or Changes requested by
   Post Title and ask which one. If more than one could match, ask.
-- **Drafting or Changes requested only.** If the post is in Compliance review, say it is
-  with the compliance reviewer and do not edit it. Scheduled and Published posts are never
-  edited.
+- **Drafting or Changes requested only.** If the post is in Compliance review, do not
+  edit it. Say it is already marked for review and ask: "Do you want to pull it back to
+  Drafting so you can keep editing?" If yes, pull it back as where-things-live sets out,
+  then carry on with the edit. If no, change nothing. Scheduled and Published posts are
+  never edited.
 - **Sent back by the reviewer:** for a Changes requested post, read the reviewer's open
   comments on its tab first, as where-things-live sets out, and work the edit around them.
 - **Read the draft** from the post's tab in their drafts Doc. That is the version you work

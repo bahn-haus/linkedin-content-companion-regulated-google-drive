@@ -37,7 +37,7 @@ compliance reviewer approves it before it goes out.
   updates the post once you approve. Say "fix the changes on [post]."
 - **send-to-compliance.** Sets a finished post's Status to Compliance review in the content
   tracker and marks its tab IN REVIEW, including a post the reviewer sent back. Say "send
-  this to compliance."
+  this to compliance." Sent one too early? Say "pull it back to drafting" to keep editing.
 - **linkedin-humanizer.** Removes AI tells. Every editing skill runs it on its result
   before handing it back, so you never need to ask for it. It checks writing only.
 - **voice-profile-builder.** Builds or updates your voice profile Doc from writing you did

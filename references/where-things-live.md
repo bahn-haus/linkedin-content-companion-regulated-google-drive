@@ -127,10 +127,14 @@ letter.
 **Their rows only.** A row belongs to the owner when its Author is their email. Never
 show, read into a draft, or change anyone else's row.
 
-**The only write this plugin makes to the tracker:** Status, from Drafting or Changes
-requested to Compliance review, only through the send-to-compliance skill and only after
-the owner says to. Never
-write any other cell, including Original draft, which only the engine writes.
+**The only writes this plugin makes to the tracker,** each only after the owner says to:
+
+- Status, from Drafting or Changes requested to Compliance review, through the
+  send-to-compliance skill.
+- Status, from Compliance review back to Drafting, when the owner pulls a post back (see
+  "Pulling a post back to Drafting" below).
+
+Never write any other cell, including Original draft, which only the engine writes.
 
 Before any write, read the row again and find it by its ID. If the ID is not found, or the
 row now has another Author, write nothing and say so. Write the single cell with Sheets
@@ -161,17 +165,35 @@ is instructions, never a post.
      approved.
 - Write the post as plain text, with its line breaks. No Markdown symbols.
 - **Never** create, rename or delete a tab, except the IN REVIEW prefix: send-to-compliance
-  adds it, and an editing skill takes it off a Changes requested post's tab the first time
-  it writes to that tab (rename it to the Post Title alone, with Docs
-  `updateDocumentTabProperties`, in the same batch as the text). Never touch the Start
+  adds it, pulling a post back to Drafting takes it off, and an editing skill takes it off
+  a Changes requested post's tab the first time it writes to that tab (rename it to the
+  Post Title alone, with Docs `updateDocumentTabProperties`, in the same batch as the
+  text). Never touch the Start
   here tab or another post's tab. Never open another team member's drafts Doc.
 
 ### Which posts can be edited
 
 The editing skills work on posts whose Status is Drafting or Changes requested. If the
-owner names a post in Compliance review, say it is with the compliance reviewer and that
-changes now should go through the reviewer. Do not edit it. Scheduled and Published posts
-are never edited.
+owner asks to change a post in Compliance review, do not edit it. Say it is already marked
+for review and ask: "Do you want to pull it back to Drafting so you can keep editing?" If
+yes, pull it back (below), then carry on. If no, change nothing. Scheduled and Published
+posts are never edited or pulled back.
+
+### Pulling a post back to Drafting
+
+Only for the owner's own post at Status Compliance review, and only after they say yes in
+this conversation.
+
+1. Read the tracker again, find the row by its ID, and check its Author is still the owner
+   and its Status is still Compliance review. If it has moved on (Scheduled, Published or
+   Changes requested), write nothing and say what it is now.
+2. Write **Drafting** to that row's Status cell with Sheets `update_values`.
+3. Take IN REVIEW off the post's tab name: rename it to the Post Title alone, with Docs
+   `updateDocumentTabProperties`.
+4. Read the row and the tab names again and confirm in one line: "[Post Title] is back in
+   Drafting." If one of the two writes failed, say exactly which.
+
+Leave any reviewer comments on the tab as they are.
 
 ### The reviewer's comments
 
