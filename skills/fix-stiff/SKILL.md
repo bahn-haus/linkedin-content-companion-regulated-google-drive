@@ -33,14 +33,19 @@ Follow `../../references/where-things-live.md` for every read and write.
 - **Find their posts:** rows in the content tracker whose Author is the owner's email.
   Never open, change or comment on anyone else's post.
 - **Pick the post:** if the owner names it ("my post about RMDs"), find the matching row
-  among their rows. If they do not, list their rows at Status Drafting by Post Title and
-  ask which one. If more than one could match, ask.
-- **Drafting only.** If the post is in Compliance review, say it is with the compliance
-  reviewer and do not edit it. Scheduled and Published posts are never edited.
+  among their rows. If they do not, list their rows at Status Drafting or Changes requested by
+  Post Title and ask which one. If more than one could match, ask.
+- **Drafting or Changes requested only.** If the post is in Compliance review, say it is
+  with the compliance reviewer and do not edit it. Scheduled and Published posts are never
+  edited.
+- **Sent back by the reviewer:** for a Changes requested post, read the reviewer's open
+  comments on its tab first, as where-things-live sets out, and work the edit around them.
 - **Read the draft** from the post's tab in their drafts Doc. That is the version you work
   on.
 - **Write back only after approval.** Show the change first. Once the owner approves, replace
-  the tab's text with the new version. Change nothing else: not the tab name, not any other tab, not the tracker row.
+  the tab's text with the new version. On a Changes requested post, also take IN REVIEW
+  off the tab name the first time you write to it. Change nothing else: no other tab, no
+  tracker cell, no comment.
 - **If the owner pastes a draft instead,** work on what they pasted, then ask which post it
   belongs to before writing anything back.
 

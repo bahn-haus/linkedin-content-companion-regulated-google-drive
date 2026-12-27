@@ -35,10 +35,12 @@ Follow `../../references/where-things-live.md` for every read.
 - **Find their posts:** rows in the content tracker whose Author is the owner's email.
   Never open anyone else's post.
 - **Pick the post:** if the owner names it ("my post about RMDs"), find the matching row
-  among their rows. If they do not, list their rows at Status Drafting by Post Title and
-  ask which one. If more than one could match, ask.
+  among their rows. If they do not, list their rows at Status Drafting or Changes requested by
+  Post Title and ask which one. If more than one could match, ask.
 - **Read the draft** from the post's tab in their drafts Doc. That is the version you
   check.
+- **Sent back by the reviewer:** for a Changes requested post, also list any of the
+  reviewer's open comments on its tab that the current draft does not yet deal with.
 - **Read only.** This skill flags; it never changes a tab or a tracker row. If the owner
   wants a flag fixed, the other skills in this plugin make the change.
 - **If the owner pastes a draft instead,** check what they pasted.

@@ -32,8 +32,12 @@ compliance reviewer approves it before it goes out.
   sound like me."
 - **fill-in-the-gaps.** Finds what a thin draft is missing, such as a real moment or a
   number, asks you only about those, and works your answers in. Say "fill in the gaps."
+- **fix-review-changes.** When the compliance reviewer sends a post back (Status
+  Changes requested), it shows each of their comments, proposes a change for each, and
+  updates the post once you approve. Say "fix the changes on [post]."
 - **send-to-compliance.** Sets a finished post's Status to Compliance review in the content
-  tracker and marks its tab IN REVIEW. Say "send this to compliance."
+  tracker and marks its tab IN REVIEW, including a post the reviewer sent back. Say "send
+  this to compliance."
 - **linkedin-humanizer.** Removes AI tells. Every editing skill runs it on its result
   before handing it back, and you can run it yourself ("humanize this," "audit this
   post"). It checks writing only.
@@ -86,3 +90,5 @@ on my RMD post," "tighten my post about the business sale," "check my drafts." E
 runs through the humanizer and is checked against your voice profile, and nothing is
 written to your drafts Doc until you approve it. Run "check this" last. Then say "send this
 to compliance." The team's compliance reviewer approves it and moves it to Scheduled.
+If the reviewer sends it back, their notes are comments on the post and its Status is
+Changes requested: say "fix the changes on [post]," then send it to compliance again.

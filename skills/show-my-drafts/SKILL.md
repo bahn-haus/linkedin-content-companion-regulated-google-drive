@@ -1,6 +1,6 @@
 ---
 name: show-my-drafts
-description: "Shows the owner their LinkedIn drafts for the week, the gaps that need their attention, and the few things they can say to improve a draft. Read only; it changes nothing. Use when the owner says show me my LinkedIn drafts, show my drafts, what are my drafts this week, or is new to the companion and asks where to start."
+description: "Shows the owner their LinkedIn drafts for the week, any posts the compliance reviewer sent back with their comments, the gaps that need their attention, and the few things they can say to improve a draft. Read only; it changes nothing. Use when the owner says show me my LinkedIn drafts, show my drafts, what are my drafts this week, or is new to the companion and asks where to start."
 ---
 
 # Show Me My LinkedIn Drafts
@@ -45,12 +45,17 @@ one and stop.
    Once it is written to their Doc, carry on with the steps below. If they say not now,
    carry on and list the missing voice profile under Gaps. If the Doc already has a voice
    profile, say nothing about it.
-2. **This week's drafts.** List their rows at Status Drafting, in Publish Date order. For
+2. **Sent back by the reviewer.** First, list any of their rows at Status Changes
+   requested. For each: the Post Title, the publish date and time, and the reviewer's
+   open comments on its tab (read as where-things-live sets out), one short line each.
+   End with: "Say 'fix the changes on [post]' and I'll work through them with you." Leave
+   this section out if there are none.
+3. **This week's drafts.** List their rows at Status Drafting, in Publish Date order. For
    each: the Post Title, the publish date and time, one line on what the post says (from
    its tab), and its Format. Show Drafting rows only. If they have no drafts, say so in
    one line. If any of their posts are in Compliance review, add one line with how many
    are with the reviewer, without listing them.
-3. **Gaps.** List only what needs the owner, one line each, with the post or idea it
+4. **Gaps.** List only what needs the owner, one line each, with the post or idea it
    belongs to:
    - Any TODO, question or note the engine left in a post's tab: short on material, a
      question for the owner, a skipped pillar, no posting days or posting time.
@@ -68,13 +73,14 @@ one and stop.
      "ideas"; never name the Idea Bank.
 
    If there are no gaps, say so in one line.
-4. **What to say next.** Close with these, one line each, and nothing else:
+5. **What to say next.** Close with these, one line each, and nothing else:
    - "Rewrite the hook on [post]" for three new openings
    - "This sounds stiff" to make it sound like you talking
    - "Fix the close" for three new endings
    - "Make this sound more like me" to add your own moment or opinion
    - "Fill in the gaps on [post]" to add real material where a draft is thin
    - "Check this" to check for client details and compliance before review
+   - "Fix the changes on [post]" to work through the reviewer's comments
    - "Send [post] to compliance" when it's ready for the reviewer
 
 Keep the whole reply short enough to read on a phone. Do not explain how the system works
