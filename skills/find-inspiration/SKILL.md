@@ -87,7 +87,9 @@ Claude's settings for this to work, and stop.
    until each pillar has its count. If a pillar truly has nothing fresh that passes the
    filters, give its slot to the pillar with the next largest weight, never to a lighter
    one.
-3. **News first.** Fill each pillar's slots with news published in the last 7 days. A
+3. **News first.** Fill each pillar's slots with news published in the last 30 days. Owners often
+   draft a few weeks ahead, so the wider window gives them more to pick from. When two
+   candidates are equally good, show the newer one. A
    guide, research piece, newsletter or blog post gets a slot only when that pillar has
    no fresh news that passes the filters, and a batch holds no more than one of them. If
    the guide slot is already used, the pillar's slot goes to the next heaviest pillar's
@@ -110,7 +112,7 @@ filters below. If the date cannot be confirmed anywhere, skip it.
 
 - **Skip list:** anything on the Idea Sources Skip list.
 - **Freshness,** from the original publish date shown on the page:
-  - News: published within the last 7 days.
+  - News: published within the last 30 days.
   - Guides, research and other content: published within the last 90 days.
   - A page that shows only an "updated" date: skip it if it is news. A guide or research
     piece counts if it was updated within the last 90 days.
@@ -118,7 +120,7 @@ filters below. If the date cannot be confirmed anywhere, skip it.
 - **Already responded to:** skip any article whose link is on one of the owner's Raw
   Materials Tracker rows or in the SOURCE of one of their Idea Bank entries.
 - **Same story they already responded to:** compare each candidate with the Submission titles of the
-  owner's Raw Materials Tracker rows submitted in the last 30 days. Those titles are
+  owner's Raw Materials Tracker rows submitted in the last 60 days. Those titles are
   headlines, so read the Submission column only; do not read the Content. Skip a candidate if it covers the same event
   (the same announcement, rule change, report or deadline), even from a different outlet.
   A new development on the same topic is not the same event and can be shown.

@@ -108,8 +108,7 @@ Never create a voice profile Doc.
 
 A Google Sheet. Read and write only its "LinkedIn Content Tracker" tab. Row 1 holds the
 headers. Read the headers every time and find each column by its header, never by its
-letter. The "In review" tab is a protected, read-only view for the compliance reviewer:
-never read posts from it and never write to it.
+letter.
 
 | Column | Holds |
 |---|---|
