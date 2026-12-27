@@ -1,6 +1,6 @@
 ---
 name: linkedin-humanizer
-description: "Remove AI tells from LinkedIn posts/comments: 2026 vocabulary density, reveal bridges, staccato fragments, stacked triads, performed sincerity. Tiered rewriter plus `--mode audit` LinkedIn post auditor. Checks writing only; it does not build the voice profile. Always defers to the owner's brand voice profile and banned words list. Not for drafting from scratch (the content engine drafts) or beating AI detectors. Keywords: humanize, de-AI, post audit, post auditor, audit before posting."
+description: "Internal step, not for the owner to ask for by name: every editing skill in this plugin runs it on its result before showing it to the owner. Removes AI tells from a LinkedIn draft (2026 vocabulary density, reveal bridges, staccato fragments, stacked triads, performed sincerity), with a tiered rewriter and an audit mode. Checks writing only; it does not build the voice profile. Always defers to the owner's brand voice profile and banned words list. When the owner says a draft sounds off or stiff, use fix-stiff."
 ---
 
 # LinkedIn Humanizer V3
@@ -63,6 +63,8 @@ Evidence tier in brackets: [strong] = replicated across 2+ independent 2025-2026
 See `sub-skills/rules-explainer.md` for per-rule justification, defenses, and citations, and `references/tier-rationale.md` §V3 for the evidence.
 
 ## When to use
+
+The plugin's editing skills call this skill; the owner does not ask for it by name.
 
 - Before publishing any AI-drafted post or comment (rewrite mode)
 - Pre-publish review of a finished draft (audit mode, see `sub-skills/post-audit.md`)
@@ -201,4 +203,5 @@ See `references/examples.md` for worked examples.
 ## Related skills
 
 - Every editing skill in this plugin (rewrite-hook, fix-stiff, fix-close, tighten,
-  make-it-mine) runs this skill on its result before handing it back.
+  fill-in-the-gaps, fix-review-changes) runs this skill on its result before handing it
+  back.

@@ -1,6 +1,6 @@
 ---
 name: fix-stiff
-description: "Rewrites a stiff LinkedIn draft as a direct, honest conversation with one person, with shorter sentences and plain English, in the owner's voice. Use when the owner asks about one of their drafts in their drafts Doc, or pastes a draft, and says it sounds stiff, too formal, robotic, corporate, or not how I talk."
+description: "Rewrites a stiff LinkedIn draft as a direct, honest conversation with one person, with shorter sentences and plain English, in the owner's voice. Use when the owner asks about one of their drafts in their drafts Doc, or pastes a draft, and says it sounds stiff, too formal, robotic, corporate, not how I talk, it doesn't sound like me, make it sound like me, or make this sound more like me. Not for adding new material such as a moment or opinion (that is fill-in-the-gaps)."
 ---
 
 # Fix Stiff
@@ -78,6 +78,8 @@ one and stop.
 4. **Run the linkedin-humanizer skill** on the result, then read it against the owner's
    voice profile and fix anything that drifts from it.
 5. **Show the rewritten post,** and write it to the post's tab once the owner approves.
+6. **Offer once:** "Want to add a real moment or opinion of yours to it?" If they say
+   yes, hand over to the fill-in-the-gaps skill for the same post.
 
 ## Claim check
 

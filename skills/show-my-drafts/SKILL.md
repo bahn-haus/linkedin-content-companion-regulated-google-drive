@@ -64,9 +64,8 @@ one and stop.
      post's tab yourself, every time; never use the Characters column, which goes out of
      date once the owner edits. Frame it as a draft that could use more substance, never
      as a length to hit, for example: "[Post]: 594 characters. It could use more
-     substance. Say 'fill in the gaps on [post]' to add a real moment or number, or 'make
-     this sound more like me' if you have a story in mind." Suggest only those two skills
-     for it. A short post that is entirely true is fine, so never suggest padding it, and
+     substance. Say 'fill in the gaps on [post]' to add a real moment, a number or a story
+     of yours." Suggest only that skill for it. A short post that is entirely true is fine, so never suggest padding it, and
      say nothing more if the owner chooses to leave it short.
    - Any Drafting row whose tab cannot be found in their drafts Doc.
    - Their unused ideas that say TODO, with what each one is waiting for. Call them
@@ -75,10 +74,9 @@ one and stop.
    If there are no gaps, say so in one line.
 5. **What to say next.** Close with these, one line each, and nothing else:
    - "Rewrite the hook on [post]" for three new openings
-   - "This sounds stiff" to make it sound like you talking
+   - "This sounds stiff" or "this doesn't sound like me" to make it sound like you talking
    - "Fix the close" for three new endings
-   - "Make this sound more like me" to add your own moment or opinion
-   - "Fill in the gaps on [post]" to add real material where a draft is thin
+   - "Fill in the gaps on [post]" to add real material or your own moment or opinion
    - "Check this" to check for client details and compliance before review
    - "Fix the changes on [post]" to work through the reviewer's comments
    - "Send [post] to compliance" when it's ready for the reviewer

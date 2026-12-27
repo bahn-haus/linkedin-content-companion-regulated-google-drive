@@ -21,17 +21,17 @@ compliance reviewer approves it before it goes out.
 - **rewrite-hook.** Three new hooks for a draft, in your voice: one counterintuitive, one
   built on a moment of yours, one a bold claim. Say "rewrite the hook."
 - **fix-stiff.** Rewrites a stiff draft as a direct, honest conversation with one person,
-  in your voice. Say "this sounds stiff."
+  in your voice. Say "this sounds stiff" or "this doesn't sound like me." Afterward it
+  offers to add a real moment or opinion of yours.
 - **fix-close.** Asks what you think the point of the post is, then offers three closing
   options built from your answer. Say "fix the close."
 - **tighten.** Shortens and simplifies a draft while keeping your wording and every fact.
   Say "tighten this."
 - **voice-compliance-check.** Flags anything that could identify a client and anything that
   breaks the Regulation doc, before you send a post to Compliance review. Say "check this."
-- **make-it-mine.** Works a moment, opinion or phrase of yours into a draft. Say "make it
-  sound like me."
 - **fill-in-the-gaps.** Finds what a thin draft is missing, such as a real moment or a
-  number, asks you only about those, and works your answers in. Say "fill in the gaps."
+  number, or works in a moment, opinion or phrase of yours. It asks you only about those,
+  and works your answers in. Say "fill in the gaps" or "make it mine."
 - **fix-review-changes.** When the compliance reviewer sends a post back (Status
   Changes requested), it shows each of their comments, proposes a change for each, and
   updates the post once you approve. Say "fix the changes on [post]."
@@ -39,8 +39,7 @@ compliance reviewer approves it before it goes out.
   tracker and marks its tab IN REVIEW, including a post the reviewer sent back. Say "send
   this to compliance."
 - **linkedin-humanizer.** Removes AI tells. Every editing skill runs it on its result
-  before handing it back, and you can run it yourself ("humanize this," "audit this
-  post"). It checks writing only.
+  before handing it back, so you never need to ask for it. It checks writing only.
 - **voice-profile-builder.** Builds or updates your voice profile Doc from writing you did
   yourself, such as emails, and how you talk. Say "build my voice profile."
 - **brainstorm-posts.** Suggests post ideas from the content strategy, weighted by your

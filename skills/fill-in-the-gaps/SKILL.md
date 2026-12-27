@@ -1,13 +1,15 @@
 ---
 name: fill-in-the-gaps
-description: "Builds out a thin LinkedIn draft with real material from the owner. Finds what the draft is missing, such as a real moment, a number, something they got wrong, an opposing view or what the reader should do, asks only about those, and works the answers into the draft in their words. Use when the owner asks about one of their drafts in their drafts Doc, or pastes a draft, and says fill in the gaps, flesh this out, this feels thin, there's not enough here, or it needs more substance. Not for a new post idea (that is brainstorm-posts) or for small wording changes (that is make-it-mine)."
+description: "Builds out a LinkedIn draft with real material from the owner. Finds what the draft is missing, such as a real moment, a number, something they got wrong, an opposing view or what the reader should do, or works in a personal detail, opinion or turn of phrase of theirs, asks only about those, and works the answers into the draft in their words without changing the post's point. Use when the owner asks about one of their drafts in their drafts Doc, or pastes a draft, and says fill in the gaps, flesh this out, this feels thin, there's not enough here, it needs more substance, make it mine, or add my take. Not for a new post idea (that is brainstorm-posts) or for a draft that sounds stiff or not like them (that is fix-stiff)."
 ---
 
 # Fill In the Gaps
 
 The engine drafts from what it has. When a draft is thin, the fix is more real material
 from the owner, not more writing. This skill finds what the draft is missing, asks the
-owner only about those parts, and works their answers in.
+owner only about those parts, and works their answers in. It also takes something only
+the owner can add, such as a moment, an opinion or how they would say it out loud, and
+works it into the draft.
 
 ## What you are working on
 
@@ -61,9 +63,10 @@ one and stop.
   to their row on the team map.
 - **Voice profile:** the Doc linked in the Voice profile column of the owner's team map
   row.
-- **Brand profile:** the Brand doc in the Engine Context folder.
+- **Brand profile:** the Brand doc in the Engine Context folder, the team's ethos and voice.
+  Every draft follows it together with the owner's voice profile.
 - **Writing rules** and **Regulation:** banned words, claims and formatting rules, Names,
-  Off limits, and the compliance rules every claim is checked against.
+  Off limits, the call to action, and the compliance rules every claim is checked against.
 - **The questions:** `../../references/deeper-questions.md`. Use them exactly as written
   there, and follow its rules for asking.
 
@@ -76,12 +79,19 @@ one and stop.
      they got wrong, no opposing view, no clear thing for the reader to do.
    Not every post needs every part. Pick only the gaps that would make this post stronger,
    at most three.
+
+   **If the owner asked to add their own take** (make it mine, add my take), or already
+   gave a moment, opinion or turn of phrase, that personal piece is the gap. If they have
+   not given it yet, ask for it, one question at a time: "When did this last come up for
+   you?" or "How would you say this to someone across the table?" Take what they say in
+   their own words, then go to step 4.
 2. **Say what's missing in one line,** for example: "This one has no real moment or
    number yet. Two quick questions."
 3. **Ask the matching questions,** one at a time, word for word from the deeper questions,
    following its rules. Record answers word for word.
 4. **Work the answers in** where they fit, usually a moment in the opening or the middle,
-   a number where the claim is, the reader's next step at the close. Change only the lines
+   a number where the claim is, the reader's next step at the close, a personal piece in
+   the opening or the turn in the middle. Change only the lines
    they touch. Keep their phrasing.
 5. **Run the claim check** below.
 6. **Run the linkedin-humanizer skill** on the changed lines, then read the post against
@@ -93,16 +103,20 @@ If the owner skips every question, change nothing and say the draft is unchanged
 
 ## Claim check
 
-Run this after every rewrite, immediately before the humanizer pass.
+Run this after every rewrite, immediately before the humanizer pass. Rewrites are where
+invented details creep in.
 
-- **Check every line, clause by clause.**
+- **Check every line, clause by clause,** not sentence by sentence. One clause of a true
+  sentence can be invented.
 - **Every claim has to trace** to the draft, the post's Source or Claim trace in the content tracker, an
   Idea Bank entry, or something the owner
-  said in this conversation: facts, numbers, dates, sequences of events and opinions.
+  said in this conversation: facts, numbers, dates, names, sequences of events and
+  opinions.
 - **Check claims about the reader, the industry and the world too.** Did the owner say
   it, or did the writing need it to be true?
-- **Watch the near-misses:** a number nudged, a date moved, an item added to a list.
-- **Anything you cannot trace comes out.** Ask the owner for the real version instead of
+- **Watch the near-misses:** a number nudged, a date moved, an item added to a list, a
+  range narrowed to one figure.
+- **Anything you cannot trace comes out.** Do not soften it. Ask the owner for the real version instead of
   supplying one.
 
 ## Hard rules
@@ -113,7 +127,9 @@ Run this after every rewrite, immediately before the humanizer pass.
 - **Never change the post's main point.** If their answer points somewhere else, say so
   and let them choose.
 - **Never name or identify a client, a prospect or their family,** even with the owner's
-  approval. Keep the story, describe the client by situation only, and say that you did.
+  approval. If the owner mentions a client, keep the story, describe the client by
+  situation only, and remove any combination of details that could identify them. Say
+  that you did.
 - **Nothing the Regulation Doc rules out** goes into the post. If an answer includes
   something it rules out, leave it out and say why in one line.
 - **Never touch a subject under Off limits** or a name under Never name.
